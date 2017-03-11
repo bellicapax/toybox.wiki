@@ -9,6 +9,6 @@
 1. Create a new enemy/mob plugin, using one of the included un-used sprite sheets.
 1. Create a collectible that when collected by a player, add the ability to fire a fireball.
 1. Randomly create slimes of three colors: red, green, blue:
-1. 1. Blue slimes kill green
-1. 1. Green slimes kill red
-1. 1. Red slimes kill blue
+    Blue slimes kill green
+    Green slimes kill red
+    Red slimes kill blue
